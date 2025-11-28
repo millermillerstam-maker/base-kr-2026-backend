@@ -1,0 +1,17 @@
+{
+  "name": "base-kr-2026-backend",
+  "version": "1.0.0",
+  "description": "Backend for BASE-KR-2026 interface",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^2.6.7",
+    "cheerio": "^1.0.0-rc.12"
+  },
+  "keywords": ["base-kr-2026", "osint", "api"],
+  "author": "Assistant",
+  "license": "MIT"
+}
